@@ -14,12 +14,12 @@ Open [Tab Brain](https://tab-brain-memory.vercel.app) in regular desktop Chrome.
 1. Open **Settings & backups** and tap **Verify connection**. Look for **Firebase verified this browser**.
 2. Choose **Compare saved sources** from the library, or open **Ask my tabs** from the sidebar. Choose **Compare my research tools**.
 3. Review the four labelled example sources. Try removing one source and watch the preview update, then include the sources you want.
-4. Choose **Approve & send to Gemini**. Watch the cloud model badge and read the completed answer.
-5. Follow a numbered source link, then return and download the research brief.
+4. Choose **Approve & send to Gemini**. When the new answer appears, check its current timestamp and the Gemini 3.5 Flash-Lite model receipt marked **cloud**. Earlier answers can remain in the history after a reload.
+5. Follow a numbered source link from the new answer, then return and download the research brief.
 
 The example tool names, features, and prices belong to the labelled demonstration pages. You can repeat the same flow with your own saved sources.
 
-If App Check rejects the browser, the approved excerpts stay on the device and the app reports the failure. [Latest hosted check](validation.md#november-28-release-checks)
+The project owner reported seeing a cited brief in regular Chrome on November 28. Automated Chrome checks that day received an App Check `403`. If that happens in your browser, the approved excerpts stay on the device and the app reports the failure. [November 28 test results](validation.md#november-28-release-checks)
 
 ## Save and find your own reading
 

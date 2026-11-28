@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-28T19:09:47.420Z",
+  "url": "https://tab-brain-memory.vercel.app",
+  "appCheck": [
+    {
+      "action": "exchangeRecaptchaEnterpriseToken",
+      "http": 403,
+      "status": "PERMISSION_DENIED",
+      "reason": "App attestation failed."
+    }
+  ],
+  "generation": [],
+  "browserVerified": false,
+  "comparisonSucceeded": false,
+  "browser": "Fresh headed Chrome 158 on the test server",
+  "testedAsset": "assets/index-DVOU2FFH.js"
+}
