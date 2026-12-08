@@ -2,7 +2,7 @@
 
 Save the readable text and original links from your Chrome tabs. Find a passage after closing the tab, keep notes, set a reminder, or compare selected sources with Gemini.
 
-[Open Tab Brain](https://tab-brain-memory.vercel.app) · [Download the Chrome extension](https://tab-brain-memory.vercel.app/downloads/tab-brain-extension.zip) · [Watch the two-minute demo](https://tab-brain-demo-review.vercel.app/) · [Testing guide](docs/testing-the-app.md)
+[Open Tab Brain](https://tab-brain-memory.vercel.app) · [Download the Chrome extension](https://tab-brain-memory.vercel.app/downloads/tab-brain-extension.zip) · [Watch the two-minute demo](https://tab-brain-memory.vercel.app/demo.html) · [Testing guide](docs/testing-the-app.md)
 
 ![Tab Brain’s library with saved pages and collections](docs/images/workspace-desktop.png)
 

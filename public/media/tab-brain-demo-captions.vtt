@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.775
+I’m comparing tools for a project. One tab has the price
+
+00:00:03.775 --> 00:00:06.659
+and another describes offline editing. Tab Brain keeps the
+
+00:00:06.659 --> 00:00:10.826
+text so I can close those tabs and still find the detail I
+
+00:00:10.826 --> 00:00:11.146
+need.
+
+00:00:15.250 --> 00:00:18.773
+I pick four pages to save. The extension stores the
+
+00:00:18.773 --> 00:00:22.296
+readable text and links before it offers to close anything.
+
+00:00:22.296 --> 00:00:24.058
+My pinned article stays open.
+
+00:00:33.250 --> 00:00:36.740
+In this Chrome run, Firebase AI Logic calls Gemini Nano
+
+00:00:36.740 --> 00:00:39.881
+on the device. It adds a two-sentence summary and
+
+00:00:39.881 --> 00:00:41.626
+three tags to the page.
+
+00:00:48.250 --> 00:00:51.850
+The saved card shows where the model ran. The original
+
+00:00:51.850 --> 00:00:55.810
+text is still in the library. This run sent zero cloud
+
+00:00:55.810 --> 00:00:56.170
+requests.
+
+00:01:01.250 --> 00:01:05.073
+Back in the extension, I’m offline. I reload, search for a
+
+00:01:05.073 --> 00:01:08.202
+word I remember, and find the original passage about
+
+00:01:08.202 --> 00:01:11.330
+offline editing. I add a private note beside it.
+
+00:01:22.250 --> 00:01:25.858
+For a comparison, I open the website’s sample library. I
+
+00:01:25.858 --> 00:01:29.466
+can read the actual excerpts and remove a page before
+
+00:01:29.466 --> 00:01:32.713
+approving what Gemini receives. My notes stay on this
+
+00:01:32.713 --> 00:01:33.074
+device.
+
+00:01:41.250 --> 00:01:44.499
+A successful Firebase cloud run compared four approved
+
+00:01:44.499 --> 00:01:46.935
+examples, returned eight linked citations, and
+
+00:01:46.935 --> 00:01:50.996
+downloaded a research brief. This is an excerpt from that
+
+00:01:50.996 --> 00:01:51.402
+run.
+
+00:01:55.250 --> 00:01:58.615
+In this browser, App Check stopped the new request
+
+00:01:58.615 --> 00:02:01.605
+before source text reached Gemini. This review cut
+
+00:02:01.605 --> 00:02:04.970
+shows the current result and the earlier, verified answer.
