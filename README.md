@@ -2,7 +2,7 @@
 
 Save the readable text and original links from your Chrome tabs. Find a passage after closing the tab, keep notes, set a reminder, or compare selected sources with Gemini.
 
-[Open Tab Brain](https://tab-brain-memory.vercel.app) · [Download the Chrome extension](https://tab-brain-memory.vercel.app/downloads/tab-brain-extension.zip) · [Watch the two-minute demo](https://tab-brain-demo-review.vercel.app/) · [Judge testing guide](docs/testing-the-app.md)
+[Open Tab Brain](https://tab-brain-memory.vercel.app) · [Download the Chrome extension](https://tab-brain-memory.vercel.app/downloads/tab-brain-extension.zip) · [Watch the two-minute demo](https://tab-brain-demo-review.vercel.app/) · [Testing guide](docs/testing-the-app.md)
 
 ![Tab Brain’s library with saved pages and collections](docs/images/workspace-desktop.png)
 
@@ -68,4 +68,4 @@ npm run dev
 
 `npm run build` builds the website, the unpacked extension, and both download bundles. `npm test` runs the unit tests. [Install the extension or run the browser checks](docs/get-started.md).
 
-[Apache-2.0 license](LICENSE) · [Devpost submission materials](docs/submission.md)
+[Apache-2.0 license](LICENSE)
