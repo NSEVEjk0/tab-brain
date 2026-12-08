@@ -27,7 +27,7 @@ If verification fails, repeat from your regular desktop browser. The project own
 4. For localhost or an unpacked extension, use **Registered development token · private test**. Register a token for your web app under **App Check → Apps → Manage debug tokens** and enter it in that browser session.
 5. Save the settings. If verification has already run and you change its credentials or method, Tab Brain reloads to apply the change. Then choose **Verify connection** and send one approved sample comparison.
 
-The hosted app and extension have separate libraries and settings. You can move a library with a backup. Keep development tokens out of source, screenshots, recordings, and public judging instructions. [Firebase’s private debug provider guide](https://firebase.google.com/docs/app-check/web/debug-provider).
+The hosted app and extension have separate libraries and settings. You can move a library with a backup. Keep development tokens out of source, screenshots, recordings, and public instructions. [Firebase’s private debug provider guide](https://firebase.google.com/docs/app-check/web/debug-provider).
 
 If the SDK shows `AI/api-not-enabled`, open **Firebase → AI Logic → Get started** for the configured project. The model endpoint is `firebasevertexai.googleapis.com`. The App Check enforcement entry is **Firebase AI Logic**.
 
